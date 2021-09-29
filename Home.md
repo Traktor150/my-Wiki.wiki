@@ -16,4 +16,7 @@
 > * "git add -A" för att börja tracka 
 > * "git commit -m "(medelande)"" första commit så att allting är igång.
 
+* Öppna vsC genom "code ."
+
+
 
